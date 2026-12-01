@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bg: #0a0806;
+    --color-card: #141008;
+    --color-border: #2d2215;
+    --color-red: #dc2626;
+    --color-gold: #d4a017;
+  }
+
+  body {
+    background-color: #0a0806;
+    color: #f5f0e8;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0a04;
+}
+::-webkit-scrollbar-thumb {
+  background: #2d2215;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #44361f;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out forwards;
+}
